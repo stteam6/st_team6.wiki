@@ -1,9 +1,9 @@
 # SEAL Team 6
 
-Members:
+Members (ID, skype):
 
-* Razalhague (g8211)
+* Razalhague (g8211, razalhague)
 * g8240
-* nikolauska (g3202)
+* nikolauska (g3202, nikolauska)
 * tarantaaa (f7022)
-* temetz (g2710) skype: teemu.kontio
+* temetz (g2710, teemu.kontio)

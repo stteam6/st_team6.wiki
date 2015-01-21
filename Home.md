@@ -7,3 +7,6 @@ Members (ID, skype):
 * nikolauska (g3202, nikolauska)
 * tarantaaa (f7022, tarleena.marttila)
 * temetz (g2710, teemu.kontio)
+
+
+[[TODO-list|TODO]]

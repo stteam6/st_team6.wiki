@@ -6,7 +6,7 @@
 <tr><td>Contriboard</td><td>Kaikki</td><td></td><td>Luo käyttäjätunnus ja tutustu</td><td></td></tr>
 <tr><td>Ewok.vm</td><td></td><td>ASAP</td><td>Virtuaalikone toimimaan, kontaktoi labrainssit</td><td>x</td></tr>
 <tr><td>Testausjärjestelmä</td><td></td><td>29.1.</td><td>RHT1 - [[ohjeet|https://github.com/narsuman/software-testing-course/wiki/group-task-GT1-spring-spring-2015#rht1--testausj%C3%A4rjestelm%C3%A4n-asentaminen-ja-k%C3%A4ytt%C3%B6%C3%B6notto]]</td><td></td></tr>
-<tr><td>Drive-kansio ja tiedosto</td><td></td><td></td><td>Tiedosto tunnusten ja salasanojen säilyttämiseen</td><td></td></tr>
+<tr><td>Drive-kansio ja tiedosto</td><td></td><td></td><td>Tiedosto tunnusten ja salasanojen säilyttämiseen</td><td>x</td></tr>
 <tr><td>Tunnukset testlinkiin</td><td>Kaikki</td><td>29.1.</td><td>Tee itsellesi tun nukset testlinkiin virtuaalikoneelle</td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>

@@ -12,7 +12,7 @@
 <tr><td>RHT1</td><td>Kaikki</td><td>5.2.</td><td>[[ohjeet|https://github.com/narsuman/software-testing-course/wiki/group-task-GT1-spring-spring-2015#rht1--testausj%C3%A4rjestelm%C3%A4n-asentaminen-ja-k%C3%A4ytt%C3%B6%C3%B6notto]] Työnnetään ewokin testlinkkiin omat henkilökohtaiset test caset</td><td></td></tr>
 <tr><td>RHT1</td><td></td><td></td><td>TestCasejen lajittelu oikeisiin hakemistoihin</td><td></td></tr>
 <tr><td>RHT1</td><td></td><td></td><td>Testaussuunnitelman laatiminen</td><td></td></tr>
-<tr><td>RHT1</td><td></td><td></td><td>Testien "ajaminen", testaussuunnitelman suorittaminen</td><td></td></tr>
+<tr><td>RHT1</td><td></td><td></td><td>Testien "ajaminen" aka testaussuunnitelman suorittaminen</td><td></td></tr>
 <tr><td>RHT1</td><td></td><td></td><td>10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa</td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 </table>

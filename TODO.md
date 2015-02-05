@@ -13,6 +13,6 @@
 <tr><td>RHT1</td><td></td><td></td><td>TestCasejen lajittelu oikeisiin hakemistoihin</td><td></td></tr>
 <tr><td>RHT1</td><td></td><td></td><td>Testaussuunnitelman laatiminen</td><td></td></tr>
 <tr><td>RHT1</td><td></td><td></td><td>Testien "ajaminen" aka testaussuunnitelman suorittaminen</td><td></td></tr>
-<tr><td>RHT1</td><td></td><td></td><td>10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa</td><td></td></tr>
+<tr><td>RHT1</td><td></td><td></td><td>10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa. Näistä asiaa 12.2. tunnilla</td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 </table>

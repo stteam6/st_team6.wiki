@@ -13,6 +13,6 @@
 <tr><td>RHT1</td><td>Teemu</td><td>10.2.</td><td>TestCasejen lajittelu oikeisiin hakemistoihin</td><td>x</td></tr>
 <tr><td>RHT1</td><td>Tara</td><td>12.2.</td><td>Testaussuunnitelman laatiminen</td><td>x</td></tr>
 <tr><td>RHT1</td><td>Kaikki</td><td>12.2.</td><td>Testien "ajaminen" aka testaussuunnitelman suorittaminen</td><td></td></tr>
-<tr><td>RHT1</td><td>Kaikki</td><td></td><td>10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa. Näistä asiaa 12.2. tunnilla</td><td></td></tr>
+<tr><td>RHT1</td><td>Kaikki</td><td></td><td>10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa. Näistä asiaa 12.2. tunnilla</td><td>x</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
